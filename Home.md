@@ -1,4 +1,5 @@
 Welcome to the RealDeviceRaidMap wiki!
 
-[[Requirements]]
-[[Installation]]
+### Gettings Started
+- [[Requirements]]
+- [[Installation]]
