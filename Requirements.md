@@ -1,3 +1,4 @@
 - Mac with Xcode and Docker installed (Mac-VM should also work but is untested)
 - Apple Developer Account
 - 1 or more iOS-Devices
+- Monocle MySQL DB (PostgreSQL and RocketMap supported soon)
