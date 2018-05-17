@@ -1,6 +1,13 @@
 ### Download the latest release
 - Download the latest release here: https://github.com/123FLO321/RealDeviceRaidMap/releases
 
+### Install requirements
+- Install Xcode
+- Install Docker
+- Install homebrew `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+- Install imagemagick 7+ `brew install tesseract`
+- Install tesseract `brew install tesseract`
+
 ### Load Docker Container
 - Start docker
 - Import the docker image `docker load < raid-map.tar`
