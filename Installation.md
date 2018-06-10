@@ -3,8 +3,8 @@
 
 ### Install requirements
 - Install Xcode
-- Clone Project ´git clone https://github.com/123FLO321/RealDeviceRaidMap´
-- Update submodules ´git submodule init && git submodule update´
+- Clone Project `git clone https://github.com/123FLO321/RealDeviceRaidMap`
+- Update submodules `git submodule init && git submodule update`
 - Setup PFSS: https://github.com/mizu-github/PGSS#setting-up
 
 ### Xcode
