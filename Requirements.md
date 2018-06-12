@@ -1,3 +1,3 @@
 - Mac with Xcode installed (Mac-VM should also work but is untested)
-- 1 or more iOS-Devices
-- Monocle MySQL DB
+- 1 or more iOS-Device(s)
+- Monocle DB
