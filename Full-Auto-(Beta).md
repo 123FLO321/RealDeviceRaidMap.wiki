@@ -50,6 +50,11 @@ make
 sudo make install
 cd ..
 rm -rf idevicelocation
+
+brew uninstall libimobiledevice
+brew install --HEAD libimobiledevice
+brew link --overwrite libimobiledevice
+sudo chmod -R 777 /var/db/lockdown/
 ```
 
 ### Configure Full-Auto
