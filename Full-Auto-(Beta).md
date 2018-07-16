@@ -1,6 +1,6 @@
 # Full Auto
 
-RDRM-PGSS Full-Auto controlls everything with one command.
+RDRM-PGSS Full-Auto controls everything with one command.
 Full-Auto is still in Beta.
 
 If you want to test Full-Auto I recomend using a completely new folder just in case something goes wrong:
@@ -62,9 +62,9 @@ TODO
 
 #### Important Config (need to change)
 - `DB_ENGINE`: Configure your DB connection.
-- `SCAN_AREA`: Set a Polygon (or MultiPolygon) where Full-Auto should scann raids inside. (make sure to import Polygon or Multipolygon like in the example in the config)
+- `SCAN_AREA`: Set a Polygon (or MultiPolygon) where Full-Auto should scan raids inside. (make sure to import Polygon or Multipolygon like in the example in the config)
 - `DEVICE_LIST`: Enter all Identifiers of the Devices you want to use. (Get them in: Xcode -> Window -> Devices and Emulators -> Device Properties -> Identifier)
-- `SCREENSHOT_DELAY` The intervall (in seconds) to capture screenshots.
+- `SCREENSHOT_DELAY` The interval (in seconds) to capture screenshots.
 - `TELEPORT_DELEAY`: The time (in seconds) to stay at coords in order to capture screenshots.
 You can leave all other settings the default values (for now)
 
