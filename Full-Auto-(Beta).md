@@ -59,8 +59,8 @@ sudo chmod -R 777 /var/db/lockdown/
 
 ### Configure Full-Auto
 - Go into the PGSS folder
-- Copy `config.example.py` to `example.py`
-- Edit `example.py`
+- Copy `config.example.py` to `config.py`
+- Edit `config.py`
 
 #### Prepare Xcode
 TODO
