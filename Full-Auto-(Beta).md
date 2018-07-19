@@ -71,6 +71,7 @@ TODO
 - `DEVICE_LIST`: Enter all Identifiers of the Devices you want to use. (Get them in: Xcode -> Window -> Devices and Emulators -> Device Properties -> Identifier)
 - `SCREENSHOT_DELAYS` The interval (in seconds) to capture screenshots. Array that matches DEVICE_LIST order.
 - `TELEPORT_DELAYS`: The time (in seconds) to stay at coords in order to capture screenshots. Array that matches DEVICE_LIST order.
+
 You can leave all other settings the default values (for now)
 
 #### Run Full-Auto
