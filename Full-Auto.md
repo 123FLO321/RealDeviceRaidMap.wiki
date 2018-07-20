@@ -9,6 +9,10 @@ RDRM-PGSS Full-Auto controls everything with one command.
 
 ### Installing requirements 
 
+#### Install homebrew (Only on MacOS)
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+
+
 #### Install Python 3.6 (Any Host)
 Download and install the latest Python 3.6 version from [here](https://www.python.org/downloads/release/python-366/) or your favourite package manager.
 
