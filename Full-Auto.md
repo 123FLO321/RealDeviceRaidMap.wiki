@@ -68,12 +68,14 @@ TODO
 
 #### SQL
 Run the following SQL to update the PGSS and Monocle tables:
+
+### MySQL:
 ```sql
 ALTER TABLE pokemon_images
-ADD COLUMN  `form` smallint(6) DEFAULT NULL;
+ADD COLUMN  form smallint(6) DEFAULT NULL;
 
 ALTER TABLE raids
-ADD COLUMN  `form` smallint(6) DEFAULT NULL;
+ADD COLUMN  form smallint(6) DEFAULT NULL;
 ```
 
 #### Important Config (need to change)
