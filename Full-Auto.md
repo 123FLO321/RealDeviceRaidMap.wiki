@@ -1,14 +1,11 @@
 # Full Auto
 
 RDRM-PGSS Full-Auto controls everything with one command.
-Full-Auto is still in Beta.
-
-If you want to test Full-Auto I recomend using a completely new folder just in case something goes wrong:
 
 ## Installation
 
 ### Clone the Repo:
-`git clone https://github.com/123FLO321/RealDeviceRaidMap -b commandline --recurse-submodules`
+`git clone https://github.com/123FLO321/RealDeviceRaidMap --recurse-submodules`
 
 ### Installing requirements 
 
@@ -64,6 +61,16 @@ sudo chmod -R 777 /var/db/lockdown/
 
 #### Prepare Xcode
 TODO
+
+#### SQL
+Run the following SQL to update the PGSS and Monocle tables:
+```sql
+ALTER TABLE pokemon_images
+ADD COLUMN  `form` smallint(6) DEFAULT NULL;
+
+ALTER TABLE raids
+ADD COLUMN  `form` smallint(6) DEFAULT NULL;
+```
 
 #### Important Config (need to change)
 - `DB_ENGINE`: Configure your DB connection.
