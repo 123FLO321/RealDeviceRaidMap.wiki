@@ -78,6 +78,15 @@ ALTER TABLE raids
 ADD COLUMN  form smallint(6) DEFAULT NULL;
 ```
 
+### PostgreSQL: 
+```
+ALTER TABLE pokemon_images
+ADD COLUMN form smallint DEFAULT NULL;
+
+ALTER TABLE raids
+ADD COLUMN form smallint DEFAULT NULL;
+```
+
 #### Important Config (need to change)
 - `DB_ENGINE`: Configure your DB connection.
 - `SCAN_AREA`: Set a Polygon (or MultiPolygon) where Full-Auto should scan raids inside. (make sure to import Polygon or Multipolygon like in the example in the config)
