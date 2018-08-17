@@ -1,3 +1,7 @@
+Outdated see: full-auto
+
+
+
 ### Download the latest release
 - Download the latest release here: https://github.com/123FLO321/RealDeviceRaidMap/releases
 
