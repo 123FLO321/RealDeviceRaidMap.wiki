@@ -34,6 +34,7 @@ Go into the PGSS folder and install the requirements: `pip3.6 install -r require
 #### Install idevicelocation (Only on MacOS)
 Run the following commands (might take a while)
 ```
+brew install --HEAD usbmuxd
 brew install --HEAD libimobiledevice
 brew install libimobiledevice
 brew install libzip
